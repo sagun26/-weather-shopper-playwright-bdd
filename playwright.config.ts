@@ -12,8 +12,10 @@ import{defineBddConfig} from 'playwright-bdd';
  * See https://playwright.dev/docs/test-configuration.
  */
 const testDir=defineBddConfig({
-  features:'e2e/features/*.fetaure',
-  steps:'e2e/steps/*.ts',
+  features:'e2e/features/**/*.feature',
+
+
+  steps:'e2e/steps/**/*.ts',
 });
 export default defineConfig({
   testDir: testDir,

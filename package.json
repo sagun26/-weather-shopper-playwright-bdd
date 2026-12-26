@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+   "scripts": {
+    "test": "bddgen && playwright test",
+    "snapshot": "bddgen && playwright test --ui",
+    "live": "bddgen && playwright test --headed --project=chromium",
+    "step":"bddgen && playwright test --debug --project=chromium"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
