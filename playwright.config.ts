@@ -1,5 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
-import{defineBddConfig}
+import{defineBddConfig} from 'playwright-bdd';
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -16,7 +16,7 @@ const testDir=defineBddConfig({
   steps:'e2e/steps/*.ts',
 });
 export default defineConfig({
-  testDir: './tests',
+  testDir: testDir,
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
